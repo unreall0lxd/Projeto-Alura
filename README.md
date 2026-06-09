@@ -1,2 +1,2 @@
 # Projeto-Alura
-zulin alura
+zulin alura, Luis Miguel Oliveira de Almeida
